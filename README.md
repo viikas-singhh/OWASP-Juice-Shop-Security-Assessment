@@ -2,7 +2,7 @@
 
 A structured Web Application Penetration Testing (VAPT) project performed against **OWASP Juice Shop** in a local Docker lab, following the **OWASP Web Security Testing Guide (WSTG)** methodology and classified using **OWASP Top 10:2021**, **CWE**, and **CVSS v3.1**.
 
-![Lab Setup](Screenshots/01-lab-setup.png)
+![Lab Setup](Screenshots/JuiceShop_Logo.png)
 
 ---
 
