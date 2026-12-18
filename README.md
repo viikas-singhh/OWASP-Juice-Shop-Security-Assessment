@@ -2,7 +2,7 @@
 
 A structured Web Application Penetration Testing (VAPT) project performed against **OWASP Juice Shop** in a local Docker lab, following the **OWASP Web Security Testing Guide (WSTG)** methodology and classified using **OWASP Top 10:2021**, **CWE**, and **CVSS v3.1**.
 
-![Scoreboard](Screenshots/00-scoreboard.png)
+![Lab Setup](Screenshots/01-lab-setup.png)
 
 ---
 
@@ -84,10 +84,11 @@ All evidence is stored in [`Screenshots/`](Screenshots/) with tokens, cookies, a
 
 | # | Screenshot | Finding |
 |---|---|---|
-| 01 | `Screenshots/01-error-handling.png` | Improper Error Handling |
-| 02 | `Screenshots/02-broken-access-control.png` | Broken Access Control (IDOR) |
-| 03 | `Screenshots/03-authentication-failure-sqli-bypass.png` | SQLi Auth Bypass |
-| 04 | `Screenshots/04-xss.png` | DOM XSS |
+| 00 | `Screenshots/01-lab-setup.png` | Lab environment |
+| 01 | `Screenshots/01-Error-Handling-Challenge.png.png` | Improper Error Handling |
+| 02 | `Screenshots/02a-broken-access-control.png` | Broken Access Control (IDOR) |
+| 03 | `Screenshots/03-auth-bypass-sqli.png` | SQLi Auth Bypass |
+| 04 | `Screenshots/04_xss_dom.png` | DOM XSS |
 | 05 | `Screenshots/05-business-logic-negative-qty.png` | Negative Quantity |
 | 06 | `Screenshots/06-jwt-payload-hash-disclosure.png` | Cryptographic Failure |
 | 07 | `Screenshots/07-weak-password-reset.png` | Weak Password Reset |
