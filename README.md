@@ -84,7 +84,6 @@ All evidence is stored in [`Screenshots/`](Screenshots/) with tokens, cookies, a
 
 | # | Screenshot | Finding |
 |---|---|---|
-| 00 | `Screenshots/00-scoreboard.png` | Challenge scoreboard |
 | 01 | `Screenshots/01-error-handling.png` | Improper Error Handling |
 | 02 | `Screenshots/02-broken-access-control.png` | Broken Access Control (IDOR) |
 | 03 | `Screenshots/03-authentication-failure-sqli-bypass.png` | SQLi Auth Bypass |
